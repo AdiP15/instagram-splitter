@@ -97,7 +97,7 @@ export function Nav() {
         {/* CTA */}
         <div className="flex items-center gap-4">
           <Link
-            href="#cta"
+            href="/editor"
             className="hidden rounded-lg bg-accent px-4 py-2 text-sm font-medium text-background transition-colors hover:bg-accent-hover active:scale-[0.98] sm:inline-flex"
           >
             Start splitting

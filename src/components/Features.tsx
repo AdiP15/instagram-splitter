@@ -5,8 +5,18 @@ import {
   FileZip,
   Crop,
 } from "@phosphor-icons/react/dist/ssr";
+import type { Icon } from "@phosphor-icons/react";
 
-const features = [
+interface FeatureItem {
+  icon: Icon;
+  title: string;
+  description: string;
+  span: string;
+  image?: string;
+  bg?: string;
+}
+
+const features: FeatureItem[] = [
   {
     icon: GridFour,
     title: "Flexible grid layouts",
